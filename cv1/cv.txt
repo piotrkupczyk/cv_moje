@@ -1,0 +1,223 @@
+\documentclass[letterpaper,11pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{tabularx}
+\usepackage{hyphenat}
+\usepackage{fontawesome}
+\input{glyphtounicode}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[polish]{babel}
+\usepackage[sfdefault]{FiraSans}
+\usepackage{graphicx}
+
+\pagestyle{fancy}
+\fancyhf{} 
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+
+\newcommand{\resumeSubSubheading}[2]{
+    \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+
+\newcommand{\resumeEducationHeading}[6]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+      \textit{\small#5} & \textit{\small #6} \\
+    \end{tabular*}\vspace{-15pt}
+}
+
+
+\newcommand{\resumeProjectHeading}[2]{
+    \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+
+\newcommand{\resumeOrganizationHeading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #2} \\
+      \textit{\small#3}
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+% Header
+\begin{center}
+    \begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}r@{}}
+        \includegraphics[width=4.5cm,height=4.5cm]{profile.jpg} & \begin{tabular}{@{}r@{}}
+            \textbf{\Huge \scshape Bartosz Siwiaszczyk} \\ \vspace{3pt}
+            \small
+            \faMobile \hspace{.5pt} \href{tel:48797354266}{+48 797 354 266}
+            $|$
+            \faAt \hspace{.5pt} \href{mailto:siwiaszczykb@gmail.com}{siwiaszczykb@gmail.com}
+            $|$
+            \faLinkedinSquare \hspace{.5pt} \href{https://linkedin.com/in/bartosz-siwiaszczyk/}{LinkedIn}
+            $|$
+            \faGithub \hspace{.5pt} \href{https://github.com/siwiaszczykb}{GitHub}
+        \end{tabular} \\
+    \end{tabular*}
+\end{center}
+
+
+\section{Edukacja}
+  \vspace{3pt}
+  \resumeSubHeadingListStart
+    
+    \resumeEducationHeading
+      {Politechnika Śląska}{}
+      {Wydział Automatyki, Elektroniki i Informatyki}{2022 \textbf{--} w trakcie}
+      {Kierunek Teleinformatyka, studia stacjonarne, inżynierskie, II rok, semestr IV}{}
+        \resumeSubHeadingListStart
+        \small{\item{
+            \textbf{}}}
+        \resumeSubHeadingListEnd
+    
+  \resumeSubHeadingListEnd
+
+\section{Umiejętności}
+  \vspace{2pt}
+  \resumeSubHeadingListStart
+    \small{\item{
+        
+        \textbf{Języki:}{ C++, C, Python, SQL, AQL, MATLAB} \\ \vspace{3pt}
+        
+        \textbf{Technologie:}{ Cisco IOS, MySQL, HTML + CSS, MS Office, LaTeX, Doxygen, UML, LTSpice} \\ \vspace{3pt}
+        
+        \textbf{Kompetencje miękkie:}{   } \\ \vspace{3pt}        
+    }}
+  \resumeSubHeadingListEnd
+
+  \section{Certyfikaty}
+  \resumeSubHeadingListStart
+    
+    \resumeOrganizationHeading
+      {Cisco CCNA v7}{Maj 2024 \textbf{--} w trakcie}{Kurs z zakresu profesjonalnej wiedzy i umiejętności z zakresu sieci komputerowych}
+    
+  \resumeSubHeadingListEnd
+
+  \section{Języki}
+  \vspace{2pt}
+  \resumeSubHeadingListStart
+    \small{\item{
+        
+        \textbf{Angielski -}{ stopień: C1} \\ \vspace{3pt}
+        
+        \textbf{Niemiecki -}{ stopień: A2} \\ \vspace{3pt}
+
+        \textbf{Włoski -}{ stopień: A1} \\ \vspace{3pt}
+      
+    }}
+  \resumeSubHeadingListEnd
+
+\section{Projekty}
+    \vspace{3pt}
+    \resumeSubHeadingListStart
+      
+      \resumeProjectHeading
+        {\textbf{Mapa} $|$ \emph{\href{https://github.com/siwiaszczykb/mapa-dijkstra}{\color{blue}GitHub}}}{}
+          \resumeItemListStart
+            \resumeItem{Projekt implementuje wyszukiwarkę najkrótszej trasy między dwoma miastami na podstawie danych o drogach zawartych w pliku tekstowym. Opiera się na zastosowaniu w języku C++ algorytmu Dijkstry do obliczania najkrótszych ścieżek.}
+          \resumeItemListEnd
+      
+      \resumeProjectHeading
+        {\textbf{Statki} $|$ \emph{\href{https://github.com/siwiaszczykb/statki-sfml}{\color{blue}GitHub}}}{}
+          \resumeItemListStart
+            \resumeItem{Projekt jest implementacją gry w "Statki". Wykorzystane zostały tablice dwuwymiarowe i dynamiczne struktury do reprezentacji plansz oraz informacji o statkach i strzałach. Zastosowano język C++ z biblioteką graficzną SFML.}
+          \resumeItemListEnd
+      
+    \resumeSubHeadingListEnd
+
+  \section{Praca dodatkowa}
+  \vspace{3pt}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {EXPACK sp. z o.o. sp. k.}{Lubliniec}
+      {Pomocnik drukarza}{Maj 2022 \textbf{--} Sierpień 2022}
+
+    \resumeSubheading
+      {Brandt Zwieback-Schokoladen GmbH + Co. KG}{Landshut, Niemcy}
+      {Dział logistyki}{Sierpień 2023 \textbf{--} Wrzesień 2023}
+ 
+  \resumeSubHeadingListEnd
+
+\section{Zainteresowania}
+  \resumeSubHeadingListStart
+    \small{\item{Do zakresu moich zainteresowań należą: cyberbezpieczeństwo, sporty motorowe, historia nowożytna oraz nauka języków.
+    Szczególnie interesuje mnie zastosowanie nowoczesnych technologii telekomunikacyjnych w Formule 1.}}
+  \resumeSubHeadingListEnd
+
+
+  \begin{center}
+      \begin{tabular*}{\textwidth}{c}
+          \textit{\small Wyrażam zgodę na przetwarzanie moich danych osobowych zawartych w moim życiorysie dla potrzeb niezbędnych do realizacji procesu rekrutacji 
+          (zgodnie z ustawą z dnia 29 sierpnia 1997 roku o ochronie danych osobowych, Dz. U. Nr 133, poz. 883).}
+      \end{tabular*}
+  \end{center}
+
+\end{document}

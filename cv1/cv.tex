@@ -1,0 +1,259 @@
+\documentclass[letterpaper,12pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{tabularx}
+\usepackage{hyphenat}
+\usepackage{fontawesome}
+\input{glyphtounicode}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[polish]{babel}
+\usepackage[sfdefault]{FiraSans}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{fontawesome} 
+\usepackage{hyperref}    
+\usepackage{geometry}    
+\usepackage{array} 
+
+\geometry{margin=1in}   
+\pagestyle{fancy}
+\fancyhf{} 
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{@{}l@{\extracolsep{\fill}}r@{}}
+      \textbf{#1} & \textit{\small#2} \\
+      \textit{\small#3} & \textit{\small#4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+
+\newcommand{\resumeSubSubheading}[2]{
+    \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+
+\newcommand{\resumeEducationHeading}[6]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+      \textit{\small#5} & \textit{\small #6} \\
+    \end{tabular*}\vspace{-15pt}
+}
+
+
+\newcommand{\resumeProjectHeading}[2]{
+    \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+
+\newcommand{\resumeOrganizationHeading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #2} \\
+      \textit{\small#3}
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\pdfgentounicode=1
+
+\begin{document}
+
+\noindent
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}cl}
+  \begin{tikzpicture}
+    %%\clip (0,0) circle (3cm); 
+    \node[anchor=center] {\includegraphics[width=5cm,height=5cm]{ne3.png}}; 
+  \end{tikzpicture} &
+  \begin{minipage}[b]{0.65\textwidth}
+      \textbf{\Huge Piotr Kupczyk} \\[1ex]
+      \faMobile\ +48 607 274 945 \\[1ex]
+      \faEnvelope\ kupczykpiotr29@gmail.com \\[1ex]
+      \faLinkedin\ \href{https://www.linkedin.com/in/piotr-kupczyk-9baba1248/}{\color{blue}LinkedIn: Piotr Kupczyk} | \faGithub\ \href{https://github.com/piotrkupczyk}{\color{blue}GitHub: piotrkupczyk} \\[2ex]
+      Jestem szybko i bezustannie uczącym się studentem Teleinformatyki. Posiadam doświadczenie w implementacji projektów programistycznych, głównie powiązanych z bazami danych. Ukończyłem kurs CCNA zdobywając umiejętności z zakresu sieci komputerowych. Aktualnie rozwijam się w kierunku FullStack Developer'a.
+  \end{minipage}
+\end{tabular*}
+
+\section{Edukacja}
+  \vspace{3pt}
+  \resumeSubHeadingListStart
+    
+    \resumeEducationHeading
+      {Politechnika Śląska}{}
+      {Wydział Automatyki, Elektroniki i Informatyki w Gliwicach}{2022 \textbf{--} w trakcie}
+      {Kierunek Teleinformatyka, studia stacjonarne, inżynierskie, III rok, semestr VI}{}
+        \resumeSubHeadingListStart
+        \small{\item{
+            \textbf{}}}
+        \resumeSubHeadingListEnd
+    
+  \resumeSubHeadingListEnd
+
+\section{Umiejętności}
+  \vspace{3pt}
+  \resumeSubHeadingListStart
+    \small{\item{
+        
+        \textbf{Języki programowania:}{ \textbf{SQL \& T-SQL \& NoSQL} - zapytania do baz danych, praca przy API sklepu internetowego, \textbf{C++} - funkcyjny oraz obiektowy, \textbf{Python} -  backend stron internetowych (FastAPI), skrypty do automatyzacji pracy przy bazach danych, \textbf{JavaScript} - frontend stron internetowych, \textbf{HDL} - VHDL w prostych projektach języków opisu sprzętu,  \textbf{MATLAB} - przetwarzanie sygnałów, telekomunikacja} \\ \vspace{3pt}
+        
+        \textbf{Technologie:}{ \textbf{MySQL} - administracja i bezpieczeństwo SQL Server, \textbf{PostgreSQL} - administracja serwerem baz danych, \textbf{Oracle} - administracja i automatyzacja bazy danych \textbf{UML} - modelowanie oprogramowania oraz baz danych, \textbf{Linux} - Debian, Mint, \textbf{Cisco IOS} - konfiguracja routerów oraz switchy, \textbf{MariaDB} - administracja serwerem baz danych, \textbf{HTML \& CSS} - proste strony internetowe, \textbf{MS Office \& LaTeX} - tworzenie dokumentacji,  \textbf{Intel Quartus} - projektowanie układów cyfrowych, \textbf{LTSpice} - symulacja układów elektronicznych,}\\ \vspace{3pt}
+       
+        \textbf{Kompetencje miękkie:} { Doświadczenie w realizacji i zarządzaniu projektami grupowymi, efektywna wymiana informacji zwrotnych, wydajne zarządzanie czasem, motywacja i pasja do nauki} \\ \vspace{3pt}        
+    }}
+  \resumeSubHeadingListEnd
+
+  \section{Języki}
+  \vspace{3pt}
+  \resumeSubHeadingListStart
+    \small{\item{
+        
+        \textbf{Angielski -}{ stopień: C1} \\ \vspace{3pt}
+        
+        \textbf{Niemiecki -}{ stopień: A1} \\ \vspace{3pt}
+    
+    }}
+  \resumeSubHeadingListEnd
+
+  \section{Doświadczenie}
+  \vspace{3pt}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {ZF Automotive}{Częstochowa}
+      {Praktyka 160h}{Wrzesień 2024}
+      \resumeItemListStart
+        \resumeItem{Analiza danych i tworzenie do nich dokumentacji, programowanie skryptów do automatyzacji zadań w języku Python i SQL, tworzenie dziennych raportów dot. podatności systemów informatycznych, administracja wewnętrzną chmurą i bazą danych}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+\newpage
+  \section{Kursy}
+  \vspace{3pt}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Cisco CCNA}{}
+      {Akademia Cisco przy Politechnice Śląskiej w Gliwicach}{Maj 2024 -- Październik 2024}
+      \resumeItemListStart
+        \resumeItem{Kurs z zakresu profesjonalnej wiedzy i umiejętności z sieci komputerowych}
+      \resumeItemListEnd
+      \resumeSubheading
+      {ING Hubs}{}
+      {Kursy online w dziedzinie Baz Danych}{Marzec 2025 -- Czerwiec 2025}
+      \resumeItemListStart
+        \resumeItem{Bazy Danych Oracle – Instalacja, konfiguracja, automatyzacja.}
+        \resumeItem{Microsoft SQL Server -  Administracja i Bezpieczeństwo SQL Server, Programowanie w SQL, T-SQL}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+  \section{Certyfikaty}
+  \vspace{3pt}
+  \resumeSubHeadingListStart
+    \small{\item{  
+      \textbf{Certyfikat językowy:} \\
+      \begin{itemize}
+        \item {FCE:} \textit{First Certificate in English, Identyfikator poświadczenia C0086833}
+      \end{itemize}
+        \textbf{Certyfikat ukończenia kursu teorytycznego, i praktycznego:}
+        \begin{itemize}
+          
+          \item {CCNA: Introduction to Networks:} \textit{konfiguracja przełączników, routerów i urządzeń końcowych w sieciach IPv4/IPv6, tworzenie schematów adresowania, implementacja i rozwiązywanie problemów w małych sieciach} 
+        \item {CCNA: Switching, Routing, and Wireless Essentials:} \textit{konfiguracja VLAN, routingu między VLAN i zabezpieczeń sieci LAN, implementacja EtherChannel, dynamicznego adresowania i routing IPv4/IPv6}
+        \item {CCNA: Enterprise Networking, Security, and Automation:} \textit{konfiguracja OSPFv2, list kontroli dostępu i usług NAT, zwiększanie bezpieczeństwa sieci, implementacja QoS, zarządzanie siecią i automatyzacja} 
+      \end{itemize}
+    }}
+  \resumeSubHeadingListEnd
+
+\section{Przykładowe projekty akademickie}
+    \vspace{3pt}
+    \resumeSubHeadingListStart
+
+          \resumeProjectHeading
+          {\textbf{Inteligentny kreator zestawów komputerowych / Python, JavaScript} $|$ \emph{\href{https://github.com/piotrkupczyk/J4R0}{\color{blue}GitHub: piotrkupczyk/J4R0}}}{}
+            \resumeItemListStart
+              \resumeItem{Projekt ten ma na celu wspomaganie użytkownika w wyborze odpowiednich komponentów do złożenia kompatybilnego zestawu komputerowego. Aplikacja webowa umożliwia wybór podzespołów zgodnych z wymaganiami użytkownika oraz generuje listę zakupową wraz z szacunkowym kosztem.}
+            \resumeItemListEnd
+          
+          \resumeProjectHeading
+          {\textbf{Zegarek cyfrowy / VHDL} $|$ \emph{\href{https://github.com/piotrkupczyk/Intel-DE1-CV-VHDL-clock}{\color{blue}GitHub: piotrkupczyk/Intel-DE1-CV-VHDL-clock}}}{}
+            \resumeItemListStart
+              \resumeItem{Projekt ten ma na celu wyświetlenie godziny w formie cyfrowej na wyświetlaczu 7-segmentowym. Zegarek posiada możliwość zmiany godziny, minuty oraz sekundy w trybie manualnym lub automatycznym.}
+            \resumeItemListEnd
+      
+        
+    \resumeSubHeadingListEnd
+
+  \section{Praca dodatkowa}
+  \vspace{3pt}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Sports Direct}{Gliwice}
+      {Sprzedawca}{Pażdziernik 2023\textbf{--} Teraz}
+
+    \resumeSubheading
+      {CCIG}{Częstochowa}
+      {Konsultant sprzedaży, zdalny asystent}{Maj 2021 \textbf{--} Lipiec 2021}
+ 
+  \resumeSubHeadingListEnd
+
+\section{Zainteresowania}
+\vspace{3pt}
+  \resumeSubHeadingListStart
+    \small{\item{Do zakresu moich zainteresowań należą: siatkówka, cyberbezpieczeństwo, sieci komputerowe, bazy danych, historia nowożytna oraz gry video.
+    W wolnym czasie nierzadko zdobywam praktyczne doświadczenie w nowych technologiach.}}
+  \resumeSubHeadingListEnd
+
+  \noindent\hrulefill
+
+\scriptsize
+\begin{center}
+  \begin{minipage}{0.99\textwidth} 
+      \textit{\tiny Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji [w tym przyszłych] (zgodnie z ustawą z dnia 10 maja 2018 roku o ochronie danych osobowych (Dz. Ustaw z 2018, poz. 1000) oraz zgodnie z Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (RODO).}
+  \end{minipage}
+\end{center}
+
+\end{document}
