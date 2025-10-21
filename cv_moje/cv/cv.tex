@@ -22,6 +22,8 @@
 \usepackage{hyperref}    
 \usepackage{geometry}    
 \usepackage{array} 
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{R}[1]{>{\raggedleft\arraybackslash}p{#1}}
 
 \geometry{margin=1in}   
 \pagestyle{fancy}
@@ -43,12 +45,13 @@
 \setlength{\tabcolsep}{0in}
 
 \titleformat{\section}{
-  \vspace{-4pt}\scshape\raggedright\large
-}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+  \vspace{-6pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-6pt}]
+
 
 \newcommand{\resumeItem}[1]{
   \item\small{
-    {#1 \vspace{-2pt}}
+    {#1 \vspace{-4pt}}
   }
 }
 
@@ -57,9 +60,26 @@
     \begin{tabular*}{0.97\textwidth}[t]{@{}l@{\extracolsep{\fill}}r@{}}
       \textbf{#1} & \textit{\small#2} \\
       \textit{\small#3} & \textit{\small#4} \\
-    \end{tabular*}\vspace{-7pt}
+    \end{tabular*}\vspace{-8pt}
 }
-
+\newcommand{\resumeProjectSubheading}[5]{%
+  \vspace{2pt}\item
+  \noindent
+  \begin{minipage}[t]{0.70\textwidth}
+    \textbf{#1}\\
+    \textit{\small #3%
+      \ifx&#5&%
+      \else\ \,|\, #5%
+      \fi}%
+  \end{minipage}%
+  \hfill
+  \begin{minipage}[t]{0.28\textwidth}
+    \raggedleft
+    \textit{\small #2}\\
+    \textit{\small #4}%
+  \end{minipage}%
+  \par\vspace{2pt}%
+}
 
 \newcommand{\resumeSubSubheading}[2]{
     \vspace{-2pt}\item
@@ -100,25 +120,31 @@
 \newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
 \newcommand{\resumeItemListStart}{\begin{itemize}}
-\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-4pt}}
 \pdfgentounicode=1
 
 \begin{document}
 
 \noindent
 \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}cl}
-  \begin{tikzpicture}
-    %%\clip (0,0) circle (3cm); 
-    \node[anchor=center] {\includegraphics[width=5cm,height=5cm]{ne3.png}}; 
+  % ZDJĘCIE W KÓŁKU — lekko podniesione, aby wyrównać z imieniem
+  \begin{tikzpicture}[baseline={(current bounding box.north)}]
+    \clip (0,0) circle (2.5cm);
+    \node at (0,0) {\includegraphics[width=5cm,height=5cm]{ChatGPT_Image_21_paz_2025_20_28_46.png}};
+    \draw[line width=0.6pt] (0,0) circle (2.5cm);
   \end{tikzpicture} &
-  \begin{minipage}[b]{0.65\textwidth}
+  \begin{minipage}[t]{0.65\textwidth}
       \textbf{\Huge Piotr Kupczyk} \\[1ex]
       \faMobile\ +48 607 274 945 \\[1ex]
       \faEnvelope\ kupczykpiotr29@gmail.com \\[1ex]
-      \faLinkedin\ \href{https://www.linkedin.com/in/piotr-kupczyk-9baba1248/}{\color{blue}LinkedIn: Piotr Kupczyk} | \faGithub\ \href{https://github.com/piotrkupczyk}{\color{blue}GitHub: piotrkupczyk} \\[2ex]
-      Jestem szybko i bezustannie uczącym się studentem Teleinformatyki. Posiadam doświadczenie w implementacji projektów programistycznych, głównie powiązanych z bazami danych. Ukończyłem kurs CCNA zdobywając umiejętności z zakresu sieci komputerowych. Aktualnie rozwijam się w kierunku FullStack Developer'a.
+      \faLinkedin\ \href{https://www.linkedin.com/in/piotr-kupczyk-9baba1248/}{\color{blue}LinkedIn: Piotr Kupczyk} 
+      | \faGithub\ \href{https://github.com/piotrkupczyk}{\color{blue}GitHub: piotrkupczyk} \\[2ex]
+      Student Teleinformatyki rozwijający się w kierunku Data Engineeringu i Cloud Computingu.\\
+      Doświadczenie w pracy z Pythonem, SQL, PostgreSQL i automatyzacją procesów.\\
+      Skupiony na rozwoju w IT, konkretnie obszarze backendu i infrastruktury chmurowej.
   \end{minipage}
 \end{tabular*}
+
 
 \section{Edukacja}
   \vspace{3pt}
@@ -127,7 +153,7 @@
     \resumeEducationHeading
       {Politechnika Śląska}{}
       {Wydział Automatyki, Elektroniki i Informatyki w Gliwicach}{2022 \textbf{--} w trakcie}
-      {Kierunek Teleinformatyka, studia stacjonarne, inżynierskie, III rok, semestr VI}{}
+      {Kierunek Teleinformatyka, studia stacjonarne, inżynierskie, IV rok, semestr VII}{}
         \resumeSubHeadingListStart
         \small{\item{
             \textbf{}}}
@@ -135,96 +161,148 @@
     
   \resumeSubHeadingListEnd
 
+\section{Doświadczenie}
+\vspace{3pt}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {ZF Automotive}{Częstochowa}
+    {Praktyka}{Wrzesień 2024}
+    \resumeItemListStart
+      \resumeItem{Analiza danych i tworzenie dokumentacji. Programowanie skryptów automatyzujących zadania w \textbf{Pythonie} i \textbf{SQL}.}
+      \resumeItem{Tworzenie dziennych raportów dotyczących podatności systemów informatycznych, administracja wewnętrzną chmurą i bazą danych.}
+      \resumeItem{Szkolenie i praktyczne wdrożenie w środowisko \textbf{Microsoft Azure}.}
+    \resumeItemListEnd
+
+ \resumeProjectSubheading
+  {Inteligentny kreator zestawów komputerowych}
+  {Politechnika Śląska}
+  {Projekt inżynierski}
+  {Maj 2025 -- Obecnie}
+  {\href{https://github.com/piotrkupczyk/J4R0}{\color{blue}GitHub: piotrkupczyk/J4R0}}
+\resumeItemListStart
+  \resumeItem{Aplikacja webowa wspierająca dobór kompatybilnych podzespołów PC. Backend: \textbf{Python (FastAPI)}, \textbf{PostgreSQL oraz Microsoft Azure}; frontend: \textbf{React/TypeScript}.}
+  \resumeItem{System rekomendacji oraz walidacja kompatybilności komponentów.}
+\resumeItemListEnd
+
+
+  \resumeProjectSubheading
+  {Article Scraper}
+  {Projekt indywidualny}
+  {Projekt rozwojowy}
+  {Październik 2025}
+  {\href{https://github.com/piotrkupczyk/article-scraper}{\color{blue}GitHub: piotrkupczyk/article-scraper}}
+\resumeItemListStart
+  \resumeItem{Automatyczne pobieranie i strukturyzacja danych z artykułów online.}
+  \resumeItem{Zastosowano \textbf{Python}, \textbf{PostgreSQL}, \textbf{REST API}, \textbf{CI/CD (GitHub Actions)}.}
+\resumeItemListEnd
+
+
+\resumeSubHeadingListEnd
+
+
+
 \section{Umiejętności}
-  \vspace{3pt}
-  \resumeSubHeadingListStart
-    \small{\item{
-        
-        \textbf{Języki programowania:}{ \textbf{SQL \& T-SQL \& NoSQL} - zapytania do baz danych, praca przy API sklepu internetowego, \textbf{C++} - funkcyjny oraz obiektowy, \textbf{Python} -  backend stron internetowych (FastAPI), skrypty do automatyzacji pracy przy bazach danych, \textbf{JavaScript} - frontend stron internetowych, \textbf{HDL} - VHDL w prostych projektach języków opisu sprzętu,  \textbf{MATLAB} - przetwarzanie sygnałów, telekomunikacja} \\ \vspace{3pt}
-        
-        \textbf{Technologie:}{ \textbf{MySQL} - administracja i bezpieczeństwo SQL Server, \textbf{PostgreSQL} - administracja serwerem baz danych, \textbf{Oracle} - administracja i automatyzacja bazy danych \textbf{UML} - modelowanie oprogramowania oraz baz danych, \textbf{Linux} - Debian, Mint, \textbf{Cisco IOS} - konfiguracja routerów oraz switchy, \textbf{MariaDB} - administracja serwerem baz danych, \textbf{HTML \& CSS} - proste strony internetowe, \textbf{MS Office \& LaTeX} - tworzenie dokumentacji,  \textbf{Intel Quartus} - projektowanie układów cyfrowych, \textbf{LTSpice} - symulacja układów elektronicznych,}\\ \vspace{3pt}
-       
-        \textbf{Kompetencje miękkie:} { Doświadczenie w realizacji i zarządzaniu projektami grupowymi, efektywna wymiana informacji zwrotnych, wydajne zarządzanie czasem, motywacja i pasja do nauki} \\ \vspace{3pt}        
-    }}
-  \resumeSubHeadingListEnd
+\vspace{3pt}
+\resumeSubHeadingListStart
+  \small{\item{
 
-  \section{Języki}
-  \vspace{3pt}
-  \resumeSubHeadingListStart
-    \small{\item{
-        
-        \textbf{Angielski -}{ stopień: C1} \\ \vspace{3pt}
-        
-        \textbf{Niemiecki -}{ stopień: A1} \\ \vspace{3pt}
-    
-    }}
-  \resumeSubHeadingListEnd
+    \textbf{Języki programowania:} { \textbf{Python}, \textbf{SQL/T-SQL}, JavaScript, Podstawy C++ i C, Bash } \\ \vspace{3pt}
 
-  \section{Doświadczenie}
-  \vspace{3pt}
-  \resumeSubHeadingListStart
-    \resumeSubheading
-      {ZF Automotive}{Częstochowa}
-      {Praktyka 160h}{Wrzesień 2024}
-      \resumeItemListStart
-        \resumeItem{Analiza danych i tworzenie do nich dokumentacji, programowanie skryptów do automatyzacji zadań w języku Python i SQL, tworzenie dziennych raportów dot. podatności systemów informatycznych, administracja wewnętrzną chmurą i bazą danych}
-      \resumeItemListEnd
-  \resumeSubHeadingListEnd
-\newpage
-  \section{Kursy}
-  \vspace{3pt}
-  \resumeSubHeadingListStart
-    \resumeSubheading
-      {Cisco CCNA}{}
-      {Akademia Cisco przy Politechnice Śląskiej w Gliwicach}{Maj 2024 -- Październik 2024}
-      \resumeItemListStart
-        \resumeItem{Kurs z zakresu profesjonalnej wiedzy i umiejętności z sieci komputerowych}
-      \resumeItemListEnd
-      \resumeSubheading
-      {ING Hubs}{}
-      {Kursy online w dziedzinie Baz Danych}{Marzec 2025 -- Czerwiec 2025}
-      \resumeItemListStart
-        \resumeItem{Bazy Danych Oracle – Instalacja, konfiguracja, automatyzacja.}
-        \resumeItem{Microsoft SQL Server -  Administracja i Bezpieczeństwo SQL Server, Programowanie w SQL, T-SQL}
-      \resumeItemListEnd
-  \resumeSubHeadingListEnd
+    \textbf{Bazy danych:} { \textbf{PostgreSQL}, \textbf{MS SQL Server}, MySQL, Oracle - modelowanie, administracja, optymalizacja zapytań } \\ \vspace{3pt}
 
-  \section{Certyfikaty}
-  \vspace{3pt}
-  \resumeSubHeadingListStart
-    \small{\item{  
-      \textbf{Certyfikat językowy:} \\
-      \begin{itemize}
-        \item {FCE:} \textit{First Certificate in English, Identyfikator poświadczenia C0086833}
-      \end{itemize}
-        \textbf{Certyfikat ukończenia kursu teorytycznego, i praktycznego:}
-        \begin{itemize}
-          
-          \item {CCNA: Introduction to Networks:} \textit{konfiguracja przełączników, routerów i urządzeń końcowych w sieciach IPv4/IPv6, tworzenie schematów adresowania, implementacja i rozwiązywanie problemów w małych sieciach} 
-        \item {CCNA: Switching, Routing, and Wireless Essentials:} \textit{konfiguracja VLAN, routingu między VLAN i zabezpieczeń sieci LAN, implementacja EtherChannel, dynamicznego adresowania i routing IPv4/IPv6}
-        \item {CCNA: Enterprise Networking, Security, and Automation:} \textit{konfiguracja OSPFv2, list kontroli dostępu i usług NAT, zwiększanie bezpieczeństwa sieci, implementacja QoS, zarządzanie siecią i automatyzacja} 
-      \end{itemize}
-    }}
-  \resumeSubHeadingListEnd
+    \textbf{Cloud/DevOps:} { \textbf{Microsoft Azure} (AZ-900, AZ-104), \textbf{GitHub Actions} (CI/CD), Docker, Git } \\ \vspace{3pt}
 
-\section{Przykładowe projekty akademickie}
-    \vspace{3pt}
-    \resumeSubHeadingListStart
+    \textbf{Backend/Data:} { \textbf{FastAPI}, web scraping, integracje API, automatyzacja w Pythonie } \\ \vspace{3pt}
 
-          \resumeProjectHeading
-          {\textbf{Inteligentny kreator zestawów komputerowych / Python, JavaScript} $|$ \emph{\href{https://github.com/piotrkupczyk/J4R0}{\color{blue}GitHub: piotrkupczyk/J4R0}}}{}
-            \resumeItemListStart
-              \resumeItem{Projekt ten ma na celu wspomaganie użytkownika w wyborze odpowiednich komponentów do złożenia kompatybilnego zestawu komputerowego. Aplikacja webowa umożliwia wybór podzespołów zgodnych z wymaganiami użytkownika oraz generuje listę zakupową wraz z szacunkowym kosztem.}
-            \resumeItemListEnd
-          
-          \resumeProjectHeading
-          {\textbf{Zegarek cyfrowy / VHDL} $|$ \emph{\href{https://github.com/piotrkupczyk/Intel-DE1-CV-VHDL-clock}{\color{blue}GitHub: piotrkupczyk/Intel-DE1-CV-VHDL-clock}}}{}
-            \resumeItemListStart
-              \resumeItem{Projekt ten ma na celu wyświetlenie godziny w formie cyfrowej na wyświetlaczu 7-segmentowym. Zegarek posiada możliwość zmiany godziny, minuty oraz sekundy w trybie manualnym lub automatycznym.}
-            \resumeItemListEnd
-      
-        
-    \resumeSubHeadingListEnd
+    \textbf{Systemy i sieci komputerowe:} { \textbf{Linux} (Debian), Bash; \textbf{Cisco IOS} — podstawowa konfiguracja } \\ \vspace{3pt}
+
+    \textbf{Narzędzia:} { VS Code, DataGrip, Azure Portal, GitHub, PowerShell, LaTeX, Microsoft Office } \\ \vspace{3pt}
+
+    \textbf{Kompetencje miękkie:} { komunikacja techniczna, analityczne myślenie, dobra organizacja, proaktywność } \\ \vspace{3pt}
+
+  }}
+\resumeSubHeadingListEnd
+
+
+
+  
+%\newpage
+
+% \section{Przykładowe projekty}
+% \vspace{3pt}
+% \resumeSubHeadingListStart
+
+%   \resumeProjectHeading
+%   {\textbf{Inteligentny kreator zestawów komputerowych} $|$ \emph{\href{https://github.com/piotrkupczyk/J4R0}{\color{blue}GitHub: piotrkupczyk/J4R0}}}{}
+%     \resumeItemListStart
+%       \resumeItem{Aplikacja webowa wspierająca dobór kompatybilnych podzespołów PC. Backend oparty na \textbf{Python (FastAPI)} i \textbf{PostgreSQL}, frontend w \textbf{HTML/JS}. Zawiera system rekomendacji oraz walidację kompatybilności części.}
+%     \resumeItemListEnd
+
+%   \resumeProjectHeading
+%   {\textbf{Article Scraper} $|$ \emph{\href{https://github.com/piotrkupczyk/article-scraper}{\color{blue}GitHub: piotrkupczyk/article-scraper}}}{}
+%     \resumeItemListStart
+%       \resumeItem{Projekt z zakresu \textbf{Data Engineering} - automatyczne pobieranie i strukturyzacja danych z artykułów online. Zastosowano \textbf{Python, PostgreSQL, REST API, CI/CD (GitHub Actions)}.}
+%     \resumeItemListEnd
+
+% \resumeSubHeadingListEnd
+
+
+\section{Kursy}
+\vspace{3pt}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {Microsoft Azure}{}
+    {Kursy z zakresu Cloud Computingu}{Październik 2025 -- Obecnie}
+    \resumeItemListStart
+      \resumeItem{AZ-104 - administracja Azure (IAM, VM, sieci, storage, monitorowanie)}
+      \resumeItem{AZ-900 - podstawy Azure (modele chmury, usługi, bezpieczeństwo, koszty)}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {ING Hubs}{}
+    {Kursy online - bazy danych}{Marzec 2025 -- Czerwiec 2025}
+    \resumeItemListStart
+      \resumeItem{MS SQL Server - administracja i bezpieczeństwo - programowanie w SQL/T-SQL}
+      \resumeItem{Oracle - instalacja, konfiguracja, automatyzacja}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Cisco CCNA}{}
+    {Akademia Cisco, Politechnika Śląska}{Maj 2024 -- Październik 2024}
+    \resumeItemListStart
+      \resumeItem{Intro to Networks, SRWE, ENSA - VLAN, routing, OSPFv2, ACL, NAT, QoS}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Certyfikaty}
+\vspace{3pt}
+\resumeSubHeadingListStart
+  \small{\item{
+
+    \textbf{Certyfikat językowy:} \\
+    \begin{itemize}
+      \item \textbf{FCE} - First Certificate in English \textit{(ID: C0086833)}
+    \end{itemize}
+
+    \textbf{Certyfikaty CCNA (część teoretyczna i praktyczna):}
+    \begin{itemize}
+      \item \textbf{Introduction to Networks} -adresacja IPv4/IPv6, konfiguracja switch/router
+      \item \textbf{SRWE} - VLAN, routing międzysieciowy, EtherChannel, DHCP
+      \item \textbf{ENSA} - OSPFv2, ACL, NAT, QoS, podstawy automatyzacji
+    \end{itemize}
+
+    \textbf{Certyfikaty Microsoft Azure (w trakcie przygotowań):}
+    \begin{itemize}
+      \item Przygotowanie do egzaminów \textbf{AZ-900} (Fundamentals) oraz \textbf{AZ-104} (Administrator Associate) - administracja zasobami chmurowymi, IAM, sieci, storage, automatyzacja.
+    \end{itemize}
+
+  }}
+\resumeSubHeadingListEnd
+
+
 
   \section{Praca dodatkowa}
   \vspace{3pt}
@@ -243,8 +321,8 @@
 \section{Zainteresowania}
 \vspace{3pt}
   \resumeSubHeadingListStart
-    \small{\item{Do zakresu moich zainteresowań należą: siatkówka, cyberbezpieczeństwo, sieci komputerowe, bazy danych, historia nowożytna oraz gry video.
-    W wolnym czasie nierzadko zdobywam praktyczne doświadczenie w nowych technologiach.}}
+    \small{\item{Do zakresu moich zainteresowań należą: siatkówka, cyberbezpieczeństwo, systemy chmurowe, bazy danych, historia nowożytna oraz gry video.
+    W wolnym czasie zdobywam praktyczne doświadczenie w nowych technologiach.}}
   \resumeSubHeadingListEnd
 
   \noindent\hrulefill
